@@ -1,0 +1,40 @@
+body {
+    background: #121212;
+    color: white;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.container {
+    background: #1e1e1e;
+    padding: 40px;
+    border-radius: 10px;
+    width: 400px;
+    text-align: center;
+}
+
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin-top: 20px;
+}
+
+
+button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #00b894;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+
+ul {
+    text-align: left;
+}
